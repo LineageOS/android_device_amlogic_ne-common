@@ -3,6 +3,7 @@ aaudio.mmap_policy=2
 aaudio.mixer_bursts=1
 audio.offload.video=true
 audio.offload.min.duration.secs=5
+ro.vendor.platform.is.forceddp=true
 
 ## Bluetooth
 bluetooth.core.gap.le.privacy.enabled=false
@@ -92,7 +93,9 @@ vendor.hwc.di_channel_number=2
 ## HDMI
 ro.vendor.platform.earlysuspend=false
 ro.vendor.platform.has.realoutputmode=true
+ro.vendor.platform.hdmi.vendor_id=1877008
 ro.vendor.platform.need.display.hdmicec=true
+ro.vendor.platform.support.4k_fps_max=75
 vendor.tv.dtv.fake_pid=0x2fff
 
 ## Media
@@ -109,6 +112,12 @@ ro.vendor.platform.support.av1=true
 vendor.media.audio.syncshow=1
 vendor.media.support.mvc=true
 vendor.tv.dtv.tf.disable=false
+
+## Platform
+ro.vendor.platform.has.mbxuimode=true
+ro.vendor.platform.has.tuner=0
+ro.vendor.platform.is.tv=0
+ro.vendor.platform.need.bench.promote=true
 
 ## Screen Control
 ro.vendor.screencontrol.maxbufsize=104857600

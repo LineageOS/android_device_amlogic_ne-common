@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70e6c9fb_ea00fbbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-04T07:35:34Z",
+      "side": 1,
+      "message": "Don\u0027t import unused props please. Look at history, tuner prop was just removed.",
+      "revId": "b9f38902f1f62693b1c19f1e4b70ceb495df319f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}

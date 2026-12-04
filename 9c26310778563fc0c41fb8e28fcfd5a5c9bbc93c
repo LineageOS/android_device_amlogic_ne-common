@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7259ff3_77e58eeb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-04T20:23:18Z",
+      "side": 1,
+      "message": "needed for SPK mute on SNA and ohm with the proper way.",
+      "revId": "9c26310778563fc0c41fb8e28fcfd5a5c9bbc93c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}

@@ -78,11 +78,6 @@ vendor/lib/vendor.amlogic.hardware.errormonitor@1.0.so
 vendor/etc/permissions/droidlogic.software.core.xml
 vendor/framework/droidlogic.software.core.jar
 
-## Gatekeeper
-vendor/bin/hw/android.hardware.gatekeeper-service.amlogic
-vendor/etc/init/android.hardware.gatekeeper-service.amlogic.rc
-vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.amlogic.xml
-
 ## Graphics
 vendor/bin/hw/android.hardware.graphics.allocator-service
 vendor/etc/gralloc/cam.xml
@@ -198,7 +193,6 @@ vendor/etc/init/tee_hdcp.rc
 vendor/etc/init/tee_key_inject.rc
 vendor/etc/init/tee_preload_fw.rc
 vendor/lib/libtee_load_video_fw.so
-vendor/lib/libteec.so
 
 ## Widevine DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex

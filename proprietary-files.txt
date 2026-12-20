@@ -184,7 +184,6 @@ vendor/etc/init/tee_hdcp.rc
 vendor/etc/init/tee_key_inject.rc
 vendor/etc/init/tee_preload_fw.rc
 vendor/lib/libtee_load_video_fw.so
-vendor/lib/libteec.so
 
 ## Widevine DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex

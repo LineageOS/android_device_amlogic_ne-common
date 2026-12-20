@@ -72,11 +72,6 @@ vendor/lib/vendor.amlogic.hardware.errormonitor@1.0.so
 vendor/etc/permissions/droidlogic.software.core.xml
 vendor/framework/droidlogic.software.core.jar
 
-## Gatekeeper
-vendor/bin/hw/android.hardware.gatekeeper-service.amlogic
-vendor/etc/init/android.hardware.gatekeeper-service.amlogic.rc
-vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.amlogic.xml
-
 ## Graphics
 vendor/bin/hw/android.hardware.graphics.allocator-service
 vendor/etc/gralloc/cam.xml

@@ -83,6 +83,10 @@ PRODUCT_PACKAGES += \
     media_codecs_amlogic_performance_dolby_vision.xml_symlink \
     oem_license.rc
 
+## Gatekeeper
+PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper-service.amlogic
+
 ## GMS
 ifeq ($(WITH_GMS),true)
 GMS_MAKEFILE ?= gms_gtv.mk

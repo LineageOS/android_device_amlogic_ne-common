@@ -83,11 +83,6 @@ vendor/bin/hw/android.hardware.dumpstate-service.droidlogic
 vendor/etc/init/dumpstate-default.droidlogic.rc
 vendor/etc/vintf/manifest/dumpstate-default.droidlogic.xml
 
-## Fastboot
-recovery/system/bin/hw/android.hardware.fastboot-service.amlogic_recovery
-recovery/system/etc/init/android.hardware.fastboot-service.amlogic_recovery.rc
-recovery/system/etc/vintf/manifest/android.hardware.fastboot-service.amlogic.xml
-
 ## Graphics
 vendor/bin/hw/android.hardware.graphics.allocator-service
 vendor/etc/gralloc/cam.xml

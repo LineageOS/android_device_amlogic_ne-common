@@ -48,14 +48,6 @@ vendor/etc/bluetooth/bt_vendor.conf
 vendor/etc/bluetooth/bt_vendor_usb.conf
 vendor/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc
 
-## Boot Control
-recovery/system/bin/hw/android.hardware.boot-service_recovery
-recovery/system/etc/init/android.hardware.boot-service.droidlogic_recovery.rc
-recovery/system/etc/vintf/manifest/android.hardware.boot-service.droidlogic.xml:recovery/system/etc/vintf/manifest/android.hardware.boot-service_recovery.droidlogic.xml
-vendor/bin/hw/android.hardware.boot-service
-vendor/etc/init/android.hardware.boot-service.droidlogic.rc
-vendor/etc/vintf/manifest/android.hardware.boot-service.droidlogic.xml
-
 ## Camera
 vendor/lib/hw/camera.amlogic.so
 

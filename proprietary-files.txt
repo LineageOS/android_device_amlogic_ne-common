@@ -219,11 +219,5 @@ vendor/etc/init/tee_key_inject.rc
 vendor/etc/init/tee_preload_fw.rc
 vendor/lib/libtee_load_video_fw.so
 
-## Thermal
-vendor/bin/hw/android.hardware.thermal-service.droidlogic
-vendor/etc/init/thermal.rc
-vendor/etc/vintf/manifest/thermal.xml
-vendor/etc/thermal_info_config.json
-
 ## Widevine DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex

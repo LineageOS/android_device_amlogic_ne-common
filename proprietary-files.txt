@@ -209,12 +209,6 @@ vendor/etc/init/tee_preload_fw.rc
 vendor/lib/libtee_load_video_fw.so
 vendor/lib/libteec.so
 
-## Thermal
-vendor/bin/hw/android.hardware.thermal-service.droidlogic
-vendor/etc/init/thermal.rc
-vendor/etc/vintf/manifest/thermal.xml
-vendor/etc/thermal_info_config.json
-
 ## USB
 vendor/bin/hw/android.hardware.usb-service.droidlogic
 vendor/bin/hw/android.hardware.usb.gadget-service.droidlogic

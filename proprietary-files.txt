@@ -78,11 +78,6 @@ vendor/lib/vendor.amlogic.hardware.errormonitor@1.0.so
 vendor/etc/permissions/droidlogic.software.core.xml
 vendor/framework/droidlogic.software.core.jar
 
-## Fastboot
-recovery/system/bin/hw/android.hardware.fastboot-service.amlogic_recovery
-recovery/system/etc/init/android.hardware.fastboot-service.amlogic_recovery.rc
-recovery/system/etc/vintf/manifest/android.hardware.fastboot-service.amlogic.xml
-
 ## Gatekeeper
 vendor/bin/hw/android.hardware.gatekeeper-service.amlogic
 vendor/etc/init/android.hardware.gatekeeper-service.amlogic.rc

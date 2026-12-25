@@ -48,6 +48,11 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
 
+## Boot control
+PRODUCT_PACKAGES += \
+    android.hardware.boot-service.amlogic \
+    android.hardware.boot-service.amlogic_recovery
+
 ## Camera
 PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-legacy \

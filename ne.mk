@@ -76,6 +76,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/media/media_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles.xml
 
 PRODUCT_PACKAGES += \
+    android.hardware.media.c2@1.2-service \
     media_codecs_amlogic_audio_ac4.xml_symlink \
     media_codecs_amlogic_audio_ddp.xml_symlink \
     media_codecs_amlogic_dolby_vision.xml_symlink \
